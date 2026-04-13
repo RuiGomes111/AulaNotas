@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>testando javascript</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    
+</head>
+<body>
+    <main class="containner">
+        <form action="" id="formulario">
+            <h2>Dado de Estudante</h2>
+            <input type="text" id="nome" placeholder="Digite Nome..." required>
+            <input type="number" id="numero" placeholder="número" required>
+            <input type="text" id="disciplina" placeholder="disciplina" required>
+            <input type="number" step="any" id="nota1" placeholder="nota1" required min="1" max="20">
+            <input type="number" step="any" id="nota2" placeholder="nota2" required min="1" max="20">
+            <input type="number" step="any" id="nota3" placeholder="nota3" required min="1" max="20">
+            <button type="submit" id="btn">Inserir</button>
+        </form>
+        <section class="notas">
+            <h2>Notas de Alunos</h2>
+            <p id="resulNome"><span>Nome:</span></p>
+            <p id="resulNumero"><span>Número:</span> </p>
+            <p id="resulDisciplina"><span>Disciplina:</span> </p>
+            <p id="resultNota1"><span>Nota 1:</span> </p>
+            <p id="resultNota2"><span>Nota 2:</span> </p>
+            <p id="resultNota3"><span>Nota 3:</span> </p>
+            <p id="media"><span>Média:</span> </p>
+
+        </section>
+    </main>
+</body>
+<script src="./assets/js/index.js"></script>
+</html>
